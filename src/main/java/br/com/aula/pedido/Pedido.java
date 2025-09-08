@@ -118,5 +118,8 @@ public class Pedido implements Pagavel, Aprovavel {
     public List<ItemPedido> getItens() { return Collections.unmodifiableList(itens); }
     public List<Pagamento> getPagamentos() { return Collections.unmodifiableList(pagamentos); }
     public List<AprovacaoPedido> getAprovacoes() { return Collections.unmodifiableList(aprovacoes); }
+
+    public void adicionarItem(ItemPedido itemPedido) {
+    }
 }
 
